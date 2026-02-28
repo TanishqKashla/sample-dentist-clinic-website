@@ -14,24 +14,6 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: 'Premium Dental Clinic - Expert Care & Modern Solutions',
   description: 'Experience professional, premium dental care services. Book your appointment today with our award-winning dental clinic.',
-  generator: 'v0.app',
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
-  },
 }
 
 export const viewport: Viewport = {
